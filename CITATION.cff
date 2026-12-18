@@ -9,8 +9,7 @@ authors:
     family-names: Copan
     orcid: 'https://orcid.org/0000-0002-8682-0813'
 message: >-
-  If you use this software, please cite it using the
-  metadata from this file.
+  If you use these experiments, please cite the published symmetry-number article below.
 repository-code: >-
   https://github.com/maxim-papusha/Experiments-SymmetryNumbers
 doi: 10.5281/zenodo.21072569
@@ -32,3 +31,10 @@ preferred-citation:
     - given-names: Kai
       family-names: Leonhard
       orcid: 'https://orcid.org/0000-0001-6231-6957'
+  journal: The Journal of Physical Chemistry A
+  year: 2026
+  volume: 130
+  issue: 49
+  start: 10104
+  end: 10113
+  doi: 10.1021/acs.jpca.6c04361

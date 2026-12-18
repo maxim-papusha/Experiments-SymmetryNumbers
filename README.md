@@ -1,7 +1,13 @@
 # SI Symmetry Numbers
 
-This repository contains the supporting-information notebooks, reference data,
-and exported reports used for the symmetry-number manuscript experiments.
+The notebooks, reference data, and exported reports in this repository accompany
+the paper [Symmetry Numbers: A Flexible Approach for Molecules and Transition States](https://doi.org/10.1021/acs.jpca.6c04361)
+(Papusha et al., *J. Phys. Chem. A* **2026**, *130* (49), 10104–10113).
+
+The symmetry-number implementation is available in the
+[StereoMolGraph repository](https://github.com/maxim-papusha/StereoMolGraph).
+For the underlying stereochemistry-aware graph representation and isomorphism
+algorithms, see [StereoMolGraph: Stereochemistry-Aware Molecular and Reaction Graphs](https://doi.org/10.1021/acs.jcim.5c02523).
 
 ## Contents
 
