@@ -2,7 +2,8 @@
 
 The notebooks, reference data, and exported reports in this repository accompany
 the paper [Symmetry Numbers: A Flexible Approach for Molecules and Transition States](https://doi.org/10.1021/acs.jpca.6c04361)
-(Papusha et al., *J. Phys. Chem. A* **2026**, *130* (49), 10104–10113).
+(Maxim Papusha, Andreas V. Copan, Brandon Rotavera, and Kai Leonhard,
+*J. Phys. Chem. A* **2026**, *130* (49), 10104–10113).
 
 The symmetry-number implementation is available in the
 [StereoMolGraph repository](https://github.com/maxim-papusha/StereoMolGraph).
